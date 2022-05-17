@@ -1,6 +1,4 @@
-# Llais y Brân
-
-Welcome to the Llais y Brân plugin page. In case you were wondering, "Llais y Brân" is Welsh for "the Crow's Voice." These plugins were written by Jim Finnis, a [lecturer in Computer Science](https://users.aber.ac.uk/jcf12/) at Aberystwyth University. This work has absolutely nothing to do with my work there!
+Welcome to the **Llais y Brân** plugin page. In case you were wondering, "Llais y Brân" is Welsh for "the Crow's Voice." These plugins were written by Jim Finnis, a [lecturer in Computer Science](https://users.aber.ac.uk/jcf12/) at Aberystwyth University. This work has absolutely nothing to do with my work there!
 
 ## Lliw
 Takes a monophonic 1V/oct root note signal and generates a poly 1V/oct signal by adding semitones above that note. For example, to generate fifths, turn on the bottom button and the seventh button above. The buttons are laid out a bit like a keyboard, so these would be the buttons corresponding to C and G.
