@@ -8,7 +8,7 @@ Here are the modules:
 Takes a monophonic 1V/oct root note signal and generates a poly 1V/oct signal by adding semitones above that note. For example, to generate fifths, turn on the bottom button and the seventh button above. The buttons are laid out a bit like a keyboard, so these would be the buttons corresponding to C and G.
 
 ## Lliw 2
-Much like the above, but while the first only outputs 1 poly channel per button pushed, this outputs a fixed number of channels (which can be changed with a knob although it will stop all output). A second output gives CV amplitudes for each channel being output by the Poly (pitch) output, and pushing a button now fades that pitch up. Pushing it again will fade it down. 
+Much like the above, but while the first only outputs 1 poly channel per button pushed, this outputs a fixed number of channels (which can be changed with a knob although it will stop all output). A second output gives CV amplitudes for each channel being output by the Poly (pitch) output, and pushing a button now fades that pitch up. Pushing it again will fade it down. Five octaves of notes are now generated, all offset by the root coming on on the input. Switch between buttons for different octaves using the two red octave buttons.
 
 A very simple use, with Lliw 2, and VCA, VCO and Audio modules:
 * Lliw2 Poly out -> VCO pitch in (1V/oct)
